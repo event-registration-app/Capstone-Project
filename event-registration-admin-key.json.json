@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "evebt-registration-app",
+  "private_key_id": "f32fa5c2bbbf7412e846819cb9b8d79888adb2fa",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvwIBADANBgkqhkiG9w0BAQEFAASCBKkwggSlAgEAAoIBAQDe4il1rEXtmKHt\n+4oiO8dLd993HdOYkgXF7uYMr1KTzbxAwrq+IJxiD43Qb7RPbopi5yVBuqwlGJ3t\nSG74E69aWZQZsuOGpYCuPJTnpRQTN+t5F2C3RMuNHL0uF6fwf4jtLRKJMnY1F7hN\nm6Ys70LmjrDfJ5mEpkC7RSSDQd/JioAP0hpL/4jGzmQH2dsV6HOvrJ0BjQouWvcG\n7t/RgfLPHBy49VZ4CQlXnYfEQLeXsJyEy8E4zl3YbirCw6IUiCu+q0XB9od4f2fo\nAjicU9EYWxsG4vb2dQ5PKjSpGs4hAgZOnMmUBy1BXzFg5FuGj4s21/GSqljrayqx\nTuE7paEtAgMBAAECggEAIMD9tMRHVn5Kta10hElipU2NcnTYpqA25vqPpieRrBTc\n6Gt1hAFI2gRNI+d2iQHGpngvenRTXfQ7KSau4BgMeeuWHxyx4RSrT2+ptk0FITnj\nid0MooIio68oggCJ9obXeXtZMP5Qbsb4l7ca+ZmDrFwl0/V+0waXlq23iu6AU56X\ns3mFYDYWcZJZdxJj2n7Ekbld7N8YhKJumi4JI4NKbu1daKobaGdMEvcjrRPocPUG\nmyLBwW3J6Q9mMHQlXLE4QxEy/SXQR1SWE/V8UwcDDGD3pDLBrP1UjzZurBjS6XNZ\n6L//VS3n8EQTItXM6azsG8AZPSgvnoCddIUkXFsTZQKBgQDxFp+Yqy0eZy2+DEDd\nPF0t2k5Q2H7NoV9j0LN9OB1i18CKyJpwcOPj4pKBGh4aA755lijXDeT1ya0ANbFb\neKqMEjIFMrx/rU6J/IEkSI1HxQalrbJlce6UNl77TBYowwBzQDt4cxhfkUGMBmT4\n2u7mY6Bfvko4YZZkJ3fmzfQKDwKBgQDsq0hwhGvZaSYi5snm/knvdZKeLrd+L5sG\n9IHXrFVi2k9p6EmQ4D0VPGTFv5jVUk4rwLHvjwAtXwU7rEuCXeq6suTZk3wgKh1Y\nfwoYl9cRVElSC24iC16k7kPFbiZMDF6SOr78TfRUQxuCPhxntUfentjqY9/GMsyd\nyVNTmA1NAwKBgQCj2tpxqrWpmjqulilns+Uoitz7eYkFPQ5WCrxS+NaQHU8RhDHj\nBfb9JTqpYBThXXYRsQrkzt60ZnOcVuHJ54MSXDN+8PLIXAOrKOCkxmKvSquv4xQC\neqLKPQHlDdtprM8bhaZlwOPp4BGKl7X8pOAF2eRf7jcHhtvuCh0l0whv5QKBgQCW\nSdqRYPXftM774NSbtCUdQ+scOgxZvD9U9lWxsIT0Zi+B0HlO36bKYnSXwqh55m8v\nh4k21/dD2JBJKYs1uRADCPEcXXS4NCY4eUve/CUdowmAaTPBuLicQZWVvPHi3wP7\nFgUL0TDzhT3lwi1lig+ehf63MT777GxVUnBwqCDiIwKBgQCfqPKZZFxWdP+TaLRK\n0T+wRwVujGYyt4xknxiEX33v81F7CtpTip/RG8WMVnTXlLr0ZID2HHk9eySEw4Rn\nQ2rghiTTcSMRc1skxJh9RYmLTzQBv3rUjGsaspN4VeMSuRTdbT06g9Lz3bXJbo9B\n4mbPsdNmoRs/xTYHzp78uxsYEw==\n-----END PRIVATE KEY-----\n",
+  "client_email": "evebt-registration-app@evebt-registration-app.iam.gserviceaccount.com",
+  "client_id": "103260927967867480524",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/evebt-registration-app%40evebt-registration-app.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
